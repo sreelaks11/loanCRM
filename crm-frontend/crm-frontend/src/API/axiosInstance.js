@@ -2,7 +2,7 @@
 import axios from 'axios'
 
 const axiosInstance = axios.create({
-    baseURL: 'http://localhost:5000/api',
+    baseURL: 'https://loancrm-backend-1qyx.onrender.com/api',
     timeout: 10000
 })
 
